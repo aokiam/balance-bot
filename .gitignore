@@ -1,0 +1,16 @@
+# firmware
+build/
+*.o
+*.elf
+*.bin
+# Quartus and ModelSim
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+*.wlf
+transcript
+# SolidWorks and KiCad temporary files
+~$*
+*-backups/
