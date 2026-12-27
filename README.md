@@ -18,11 +18,12 @@ firmware skeleton only; currently prototyping hardware.
 
 ## Hardware
 | Component | No. Needed | Purpose |
-| STM32F411CEU6 | 1 | Main microcontroller
-| DE10-Lite | 1 | Remote control (gyroscope)
-| MPU6500 | 1 | 6-axis IMU
-| TB6612FNG | 1 | Motor driver 
-| GA12-N20 50:1 encoder motors | 2 | Wheel motors
-| nRF24L01+ | 2 | RF transceiver
-| MP1584 5V buck | 1 | DC voltage regulator
-| LiPo Cells (as 2S2P) | 4 | Battery power
+| ----- | ----- | ----- |
+| STM32F411CEU6 | 1 | Main microcontroller | 
+| DE10-Lite | 1 | Remote control (gyroscope) |
+| MPU6500 | 1 | 6-axis IMU |
+| TB6612FNG | 1 | Motor driver |
+| GA12-N20 50:1 encoder motors | 2 | Wheel motors |
+| nRF24L01+ | 2 | RF transceiver |
+| MP1584 5V buck | 1 | DC voltage regulator |
+| LiPo Cells (as 2S2P) | 4 | Battery power |
